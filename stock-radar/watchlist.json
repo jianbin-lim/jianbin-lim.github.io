@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-29T16:17:15.467Z",
+  "exportedAt": "2026-11-29T16:17:19.495Z",
   "groups": [
     {
       "id": "g1",
@@ -52,11 +52,6 @@
     {
       "code": "000530",
       "name": "冰山冷热",
-      "group": "g1"
-    },
-    {
-      "code": "002685",
-      "name": "华东重机",
       "group": "g1"
     },
     {
@@ -115,6 +110,11 @@
       "group": "gmwtoyat7"
     },
     {
+      "code": "002685",
+      "name": "华东重机",
+      "group": "gmwtoyat7"
+    },
+    {
       "code": "301052",
       "name": "果麦文化",
       "group": "g3"
@@ -145,5 +145,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-29T16:17:15.467Z"
+  "updatedAt": "2026-11-29T16:17:19.495Z"
 }

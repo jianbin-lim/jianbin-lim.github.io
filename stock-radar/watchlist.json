@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-29T16:16:30.332Z",
+  "exportedAt": "2026-11-29T16:16:37.592Z",
   "groups": [
     {
       "id": "g1",
@@ -35,11 +35,6 @@
   "activeGroup": "g1",
   "watchlist": [
     {
-      "code": "603030",
-      "name": "全筑股份",
-      "group": "g1"
-    },
-    {
       "code": "603960",
       "name": "克来机电",
       "group": "g2"
@@ -62,6 +57,11 @@
     {
       "code": "002685",
       "name": "华东重机",
+      "group": "g1"
+    },
+    {
+      "code": "603030",
+      "name": "全筑股份",
       "group": "g1"
     },
     {
@@ -145,5 +145,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-29T16:16:30.332Z"
+  "updatedAt": "2026-11-29T16:16:37.592Z"
 }

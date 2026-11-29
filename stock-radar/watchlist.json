@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-29T16:17:19.495Z",
+  "exportedAt": "2026-11-29T16:17:21.591Z",
   "groups": [
     {
       "id": "g1",
@@ -32,7 +32,7 @@
       "name": "独立趋势"
     }
   ],
-  "activeGroup": "g1",
+  "activeGroup": "gmwtoyat7",
   "watchlist": [
     {
       "code": "603960",
@@ -52,11 +52,6 @@
     {
       "code": "000530",
       "name": "冰山冷热",
-      "group": "g1"
-    },
-    {
-      "code": "603030",
-      "name": "全筑股份",
       "group": "g1"
     },
     {
@@ -115,6 +110,11 @@
       "group": "gmwtoyat7"
     },
     {
+      "code": "603030",
+      "name": "全筑股份",
+      "group": "gmwtoyat7"
+    },
+    {
       "code": "301052",
       "name": "果麦文化",
       "group": "g3"
@@ -145,5 +145,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-29T16:17:19.495Z"
+  "updatedAt": "2026-11-29T16:17:21.591Z"
 }

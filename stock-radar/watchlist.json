@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-29T19:13:55.178Z",
+  "exportedAt": "2026-11-29T19:13:59.604Z",
   "groups": [
     {
       "id": "g1",
@@ -34,11 +34,6 @@
   ],
   "activeGroup": "g2",
   "watchlist": [
-    {
-      "code": "002708",
-      "name": "光洋股份",
-      "group": "g2"
-    },
     {
       "code": "600467",
       "name": "好当家",
@@ -125,6 +120,11 @@
       "group": "gmwce8f0t"
     },
     {
+      "code": "002708",
+      "name": "光洋股份",
+      "group": "g2"
+    },
+    {
       "code": "605488",
       "name": "福莱新材",
       "group": "g2"
@@ -140,5 +140,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-29T19:13:55.178Z"
+  "updatedAt": "2026-11-29T19:13:59.604Z"
 }

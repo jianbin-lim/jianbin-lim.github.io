@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-29T16:18:30.176Z",
+  "exportedAt": "2026-11-29T16:18:34.672Z",
   "groups": [
     {
       "id": "g1",
@@ -37,6 +37,11 @@
     {
       "code": "000158",
       "name": "常山北明",
+      "group": "gmwtoyat7"
+    },
+    {
+      "code": "300324",
+      "name": "旋极信息",
       "group": "gmwtoyat7"
     },
     {
@@ -90,11 +95,6 @@
       "group": "g2"
     },
     {
-      "code": "300324",
-      "name": "旋极信息",
-      "group": "gmwtoyat7"
-    },
-    {
       "code": "002771",
       "name": "真视通",
       "group": "gmwtoyat7"
@@ -145,5 +145,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-29T16:18:30.176Z"
+  "updatedAt": "2026-11-29T16:18:34.672Z"
 }

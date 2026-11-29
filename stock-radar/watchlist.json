@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-29T16:17:21.591Z",
+  "exportedAt": "2026-11-29T16:17:26.502Z",
   "groups": [
     {
       "id": "g1",
@@ -90,13 +90,13 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "300324",
-      "name": "旋极信息",
+      "code": "301391",
+      "name": "卡莱特",
       "group": "gmwtoyat7"
     },
     {
-      "code": "301391",
-      "name": "卡莱特",
+      "code": "300324",
+      "name": "旋极信息",
       "group": "gmwtoyat7"
     },
     {
@@ -145,5 +145,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-29T16:17:21.591Z"
+  "updatedAt": "2026-11-29T16:17:26.502Z"
 }

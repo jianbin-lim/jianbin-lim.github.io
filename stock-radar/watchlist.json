@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-29T16:17:43.731Z",
+  "exportedAt": "2026-11-29T16:17:54.015Z",
   "groups": [
     {
       "id": "g1",
@@ -34,6 +34,11 @@
   ],
   "activeGroup": "gmwtoyat7",
   "watchlist": [
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "group": "gmwtoyat7"
+    },
     {
       "code": "603960",
       "name": "克来机电",
@@ -145,5 +150,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-29T16:17:43.731Z"
+  "updatedAt": "2026-11-29T16:17:54.015Z"
 }

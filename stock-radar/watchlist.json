@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-29T16:18:25.836Z",
+  "exportedAt": "2026-11-29T16:18:30.176Z",
   "groups": [
     {
       "id": "g1",
@@ -90,11 +90,6 @@
       "group": "g2"
     },
     {
-      "code": "002685",
-      "name": "华东重机",
-      "group": "gmwtoyat7"
-    },
-    {
       "code": "300324",
       "name": "旋极信息",
       "group": "gmwtoyat7"
@@ -150,5 +145,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-29T16:18:25.836Z"
+  "updatedAt": "2026-11-29T16:18:30.176Z"
 }

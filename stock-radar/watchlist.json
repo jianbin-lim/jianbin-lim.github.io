@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-29T19:13:35.254Z",
+  "exportedAt": "2026-11-29T19:13:55.178Z",
   "groups": [
     {
       "id": "g1",
@@ -34,6 +34,11 @@
   ],
   "activeGroup": "g2",
   "watchlist": [
+    {
+      "code": "002708",
+      "name": "光洋股份",
+      "group": "g2"
+    },
     {
       "code": "600467",
       "name": "好当家",
@@ -135,5 +140,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-29T19:13:35.254Z"
+  "updatedAt": "2026-11-29T19:13:55.178Z"
 }

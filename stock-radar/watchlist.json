@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-30T22:09:20.099Z",
+  "exportedAt": "2026-11-30T22:10:31.659Z",
   "groups": [
     {
       "id": "g1",
@@ -38,6 +38,11 @@
   ],
   "activeGroup": "g2",
   "watchlist": [
+    {
+      "code": "300115",
+      "name": "长盈精密",
+      "group": "g2"
+    },
     {
       "code": "600467",
       "name": "好当家",
@@ -144,5 +149,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-30T22:09:20.099Z"
+  "updatedAt": "2026-11-30T22:10:31.659Z"
 }

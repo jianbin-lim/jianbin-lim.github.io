@@ -968,3 +968,10 @@ input[type=date]::-webkit-calendar-picker-indicator{filter:none;opacity:.7}
 /* watch emphasis: rule term + trigger rule */
 .pool-row.watch-row .dev-term,.pool-row.watch-row .space-rule{color:var(--amber2);font-style:normal;font-weight:700}
 
+
+/* prediction morning / next sections */
+.pred-section+.pred-section{border-top:1px solid var(--line)}
+.pred-section-head{display:flex;align-items:center;gap:10px;padding:9px 16px;background:rgba(169,102,16,.04);border-bottom:1px solid var(--line)}
+.pred-section-head b{font-size:12px;color:var(--amber2);letter-spacing:.4px}
+.pred-section-head span{font-size:10px;color:var(--dim2)}
+

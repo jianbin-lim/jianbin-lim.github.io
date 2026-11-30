@@ -38,6 +38,11 @@ function nowHm(){
   var d=new Date();
   return String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");
 }
+function predictionSessionDate(){
+  var d=new Date(), wd=d.getDay(), today=todayYmd(), hm=nowHm();
+  if(wd===0||wd===6) return nextTradeDate(today);
+  return hm>="15:00"?nextTradeDate(today):today;
+}
 function isPreOpenNow(){
   var d=new Date(), wd=d.getDay();
   return wd===0||wd===6||nowHm()<"09:15";
@@ -264,18 +269,17 @@ var monitor={items:[],loading:false,lastAt:0,error:"",token:0};
 var monitorSet={};
 var PREDICT_URL="https://dycalchis.eastmoney.com/price-anomaly/list?team=h5&product=EastMoney&client=WAP&version=9001&name=WAP&user=123&pageSize=200&pageNo=1&type=2";
 var predict={items:[],loading:false,lastAt:0,error:"",date:"",token:0};
-var PREDICT_TODAY_CACHE="abn.predict.today.v1";
-function readPredictToday(){
+var PREDICT_SESSION_CACHE="abn.predict.session.v1";
+function readPredictSession(){
   try{
-    var o=JSON.parse(localStorage.getItem(PREDICT_TODAY_CACHE)||"null");
-    return o&&o.date&&Array.isArray(o.items)?o:null;
+    var o=JSON.parse(localStorage.getItem(PREDICT_SESSION_CACHE)||"null");
+    return o&&o.sessionDate&&Array.isArray(o.items)?o:null;
   }catch(e){ return null; }
 }
-function savePredictToday(date,items){
+function savePredictSession(sessionDate,sourceDate,items){
   try{
-    var today=(items||[]).filter(function(x){ return x&&x.state==="today"; });
-    if(!today.length) return;
-    localStorage.setItem(PREDICT_TODAY_CACHE,JSON.stringify({date:date||"",savedAt:Date.now(),items:today}));
+    if(!sessionDate||!items||!items.length) return;
+    localStorage.setItem(PREDICT_SESSION_CACHE,JSON.stringify({sessionDate:sessionDate,sourceDate:sourceDate||"",savedAt:Date.now(),items:items}));
   }catch(e){}
 }
 var PREDICT_BOARD={1:"沪市主板",4:"创业板",5:"科创板",8:"北交所"};
@@ -1591,7 +1595,14 @@ async function loadPredict(force){
     // 官方预测只给触发涨幅，触发价需要按现价换算；失败时保留涨幅、触发价显示 —
     await hydratePredictPrices(predict.items);
     await hydratePredictRanges(predict.items,predict.date);
-    savePredictToday(predict.date,predict.items);
+    var session=predictionSessionDate(), cached=readPredictSession();
+    if(!cached||cached.sessionDate!==session){
+      var nextItems=predict.items.filter(function(x){return x.state==="next";});
+      var todayItems=predict.items.filter(function(x){return x.state==="today";});
+      var src=(session!==predict.date)?nextItems:todayItems;
+      if(!src.length) src=nextItems.length?nextItems:todayItems;
+      savePredictSession(session,predict.date,src);
+    }
   }catch(e){
     if(token===predict.token) predict.error=e.message||"严重异动预测拉取失败";
   }finally{
@@ -1663,13 +1674,13 @@ function predictRowHtml(x){
   // 列表上显示还差多少（剩余空间），触发价仍按昨收 × (1+t) 换算。
   var todayRemain=x.trigger!=null?Math.max(0,x.trigger-(x.pct==null?0:x.pct)):null;
   var triggerPct=isNext?nextTriggerPct:todayRemain;
-  var historic=!!x.historic;
-  var triggerLabel=isNext?"次日触发":(historic?"当日空间":"今日还差");
+  var historic=!!x.historic, sessionView=!!x.sessionView;
+  var triggerLabel=sessionView?"预测触发":(isNext?"次日触发":(historic?"当日空间":"今日还差"));
   var trigPrice=x.triggerPrice!=null?"¥"+fmtPrice(x.triggerPrice):"—";
   var nowPrice=x.price!=null?"¥"+fmtPrice(x.price):"—";
   var same=!!x.same;
   var closed=isTimeClosed(nowHm());
-  var todayCap=historic?"当日收盘":(closed?"今日收盘":"今日");
+  var todayCap=sessionView?"基准日":(historic?"当日收盘":(closed?"今日收盘":"今日"));
   var currentMeta=same
     ? '<small class="pred-x">'+x.days+'日偏离 '+fmtPct(x.dev)+'</small><small class="pred-range">同向异动</small>'
     : '<small class="pred-x">'+x.days+'日最大涨幅 '+fmtPct(x.dev)+'</small><small class="pred-range">区间 '+esc(x.rangeText||("截至 "+fmtMD(predict.date)))+'</small>';
@@ -2570,26 +2581,20 @@ function renderPoolList(){
     return x.state==="today"&&x.trigger!=null&&x.trigger<=(Number(x.limit)||10)+0.001&&(x.pct==null||x.pct<x.trigger);
   });
   var nexts=predict.items.filter(function(x){return x.state==="next";});
-  var cache=readPredictToday();
-  var showCache=!!(cache&&cache.items.length&&!todays.length);
-  if(!todays.length&&!nexts.length&&!showCache){
+  var session=predictionSessionDate();
+  var snap=readPredictSession();
+  var useSnap=!!(snap&&snap.sessionDate===session&&snap.items.length);
+  var view=useSnap?snap.items:((session!==predict.date)?nexts:todays);
+  if(!view.length) view=nexts.length?nexts:todays;
+  if(!view.length){
     if(predict.loading) box.innerHTML='<div class="pool-empty"><b>正在拉取严重异动预测</b>直接读取东方财富“今日 / 次日”触发测算。</div>';
     else if(predict.error) box.innerHTML='<div class="pool-empty"><b>严重异动预测没有拿到数据</b>点“扫描异动池”重试；也可以直接输入代码复核个股。</div>';
     else box.innerHTML='<div class="pool-empty"><b>当前没有需要提示的严重异动预测</b>只保留今日涨幅至涨停、或次日可能触发 10 日 / 30 日红线的标的。</div>';
     return;
   }
-  var html="";
-  if(todays.length){
-    html+='<div class="pred-section"><div class="pred-section-head"><b>今日可能触发</b><span>今日涨幅至涨停，能触发严重异动的个股</span></div>'+todays.map(predictRowHtml).join("")+'</div>';
-  }else if(showCache){
-    var sameDay=cache.date===predict.date;
-    var hist=cache.items.map(function(x){ return Object.assign({},x,{historic:true}); });
-    html+='<div class="pred-section"><div class="pred-section-head"><b>'+(sameDay?"今日异动留存":"上一交易日异动")+'</b><span>'+esc(cache.date)+' 收盘留存 · 共 '+hist.length+' 只</span></div>'+hist.map(predictRowHtml).join("")+'</div>';
-  }
-  if(nexts.length){
-    html+='<div class="pred-section"><div class="pred-section-head"><b>次日可能触发</b><span>次日触发所需涨幅与价格</span></div>'+nexts.map(predictRowHtml).join("")+'</div>';
-  }
-  box.innerHTML=html;
+  var viewItems=view.map(function(x){ return Object.assign({},x,{sessionView:x.state==="next",historic:false}); });
+  var sessionLabel=fmtMD(session)+(session!==todayYmd()?"（下一交易日）":"");
+  box.innerHTML='<div class="pred-section"><div class="pred-section-head"><b>今日预测</b><span>预测日 '+sessionLabel+' · 共 '+viewItems.length+' 只 · 15:00 后刷新</span></div>'+viewItems.map(predictRowHtml).join("")+'</div>';
 }
 function renderPoolMeta(){
   var status=$("#poolStatus"), time=$("#poolTime"), prog=$("#poolProgress");
@@ -2601,10 +2606,9 @@ function renderPoolMeta(){
   if(pool.mode==="near"){
     status.textContent=predict.loading?"预测拉取中":"严重异动预测";
     time.textContent=predict.error?predict.error:(predict.date?("东财 · "+predict.date+(predict.lastAt?" "+poolTime(predict.lastAt):"")):"尚未拉取");
-    var nn=predict.items.filter(function(x){return x.state==="next";}).length;
-    var nt=predict.items.filter(function(x){return x.state==="today";}).length;
-    var hc=(!nt&&readPredictToday())?readPredictToday().items.length:0;
-    prog.textContent=(nt||nn||hc)?(nt?("今日 "+nt+" 只 · 次日 "+nn+" 只"):("上一日 "+hc+" 只 · 次日 "+nn+" 只")):"";
+    var ps=predictionSessionDate(), sn=readPredictSession();
+    var count=(sn&&sn.sessionDate===ps)?sn.items.length:predict.items.length;
+    prog.textContent=count?("预测日 "+fmtMD(ps)+" · "+count+" 只"):"";
     return;
   }
   if(pool.mode==="watch"){

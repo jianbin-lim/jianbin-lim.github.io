@@ -1644,6 +1644,11 @@ function predictRowHtml(x){
   if(isNext && !x.same && x.trigger!=null && basePx>0){
     nextTriggerPct=Math.round((roundPrice(basePx*(1+x.trigger/100))/basePx-1)*10000)/100;
   }
+  // 当日记录的 t 是“相对昨收的总涨幅”，不是次日相对今收的涨幅；
+  // 列表上显示还差多少（剩余空间），触发价仍按昨收 × (1+t) 换算。
+  var todayRemain=x.trigger!=null?Math.max(0,x.trigger-(x.pct==null?0:x.pct)):null;
+  var triggerPct=isNext?nextTriggerPct:todayRemain;
+  var triggerLabel=isNext?"次日触发":"今日还差";
   var trigPrice=x.triggerPrice!=null?"¥"+fmtPrice(x.triggerPrice):"—";
   var nowPrice=x.price!=null?"¥"+fmtPrice(x.price):"—";
   var same=!!x.same;
@@ -1671,7 +1676,7 @@ function predictRowHtml(x){
       '<span>'+esc(x.code)+' · '+esc(x.boardName)+'</span>'+
     '</div>'+
     '<div class="pr-quote"><small class="pred-cap quote-cap">'+todayCap+'</small><span class="pq-line"><b class="'+cls(x.pct)+'">'+fmtPct(x.pct)+'</b><span class="price-hl">'+nowPrice+'</span></span>'+currentMeta+'</div>'+
-    '<div class="pr-dev"><small class="pred-cap trig-cap">次日触发</small><span class="pd-line"><b class="'+triggerCls+'">'+fmtPct(nextTriggerPct)+'</b><span class="price-hl">'+trigPrice+'</span></span>'+nextMeta+'<small class="pred-trigger">触发：'+esc(x.rule)+'</small></div>'+
+    '<div class="pr-dev"><small class="pred-cap trig-cap">'+triggerLabel+'</small><span class="pd-line"><b class="'+triggerCls+'">'+fmtPct(triggerPct)+'</b><span class="price-hl">'+trigPrice+'</span></span>'+nextMeta+'<small class="pred-trigger">触发：'+esc(x.rule)+'</small></div>'+
     '<div class="pr-act">'+
       '<button type="button" class="add'+(watched?" on":"")+'" data-watch-code="'+esc(x.code)+'" data-watch-name="'+esc(x.name)+'">'+(watched?"★ 已关注":"＋ 关注")+'</button>'+
       '<button type="button" class="open" data-open-code="'+esc(x.code)+'">复核 →</button>'+
@@ -2545,14 +2550,24 @@ function renderPoolList(){
       active.map(function(w){ return by[w.code]; }).filter(Boolean).map(poolRowHtml).join("");
     return;
   }
+  var todays=predict.items.filter(function(x){
+    return x.state==="today"&&x.trigger!=null&&x.trigger<=(Number(x.limit)||10)+0.001&&(x.pct==null||x.pct<x.trigger);
+  });
   var nexts=predict.items.filter(function(x){return x.state==="next";});
-  if(!nexts.length){
-    if(predict.loading) box.innerHTML='<div class="pool-empty"><b>正在拉取严重异动预测</b>直接读取东方财富“次日”触发测算。</div>';
+  if(!todays.length&&!nexts.length){
+    if(predict.loading) box.innerHTML='<div class="pool-empty"><b>正在拉取严重异动预测</b>直接读取东方财富“今日 / 次日”触发测算。</div>';
     else if(predict.error) box.innerHTML='<div class="pool-empty"><b>严重异动预测没有拿到数据</b>点“扫描异动池”重试；也可以直接输入代码复核个股。</div>';
-    else box.innerHTML='<div class="pool-empty"><b>当前没有需要提示的严重异动预测</b>只保留涨幅为正、次日可能触发 10 日 / 30 日红线的标的。</div>';
+    else box.innerHTML='<div class="pool-empty"><b>当前没有需要提示的严重异动预测</b>只保留今日涨幅至涨停、或次日可能触发 10 日 / 30 日红线的标的。</div>';
     return;
   }
-  box.innerHTML=nexts.map(predictRowHtml).join("");
+  var html="";
+  if(todays.length){
+    html+='<div class="pred-section"><div class="pred-section-head"><b>今日可能触发</b><span>今日涨幅至涨停，能触发严重异动的个股</span></div>'+todays.map(predictRowHtml).join("")+'</div>';
+  }
+  if(nexts.length){
+    html+='<div class="pred-section"><div class="pred-section-head"><b>次日可能触发</b><span>次日触发所需涨幅与价格</span></div>'+nexts.map(predictRowHtml).join("")+'</div>';
+  }
+  box.innerHTML=html;
 }
 function renderPoolMeta(){
   var status=$("#poolStatus"), time=$("#poolTime"), prog=$("#poolProgress");
@@ -2565,7 +2580,8 @@ function renderPoolMeta(){
     status.textContent=predict.loading?"预测拉取中":"严重异动预测";
     time.textContent=predict.error?predict.error:(predict.date?("东财 · "+predict.date+(predict.lastAt?" "+poolTime(predict.lastAt):"")):"尚未拉取");
     var nn=predict.items.filter(function(x){return x.state==="next";}).length;
-    prog.textContent=nn?("次日 "+nn+" 只"):"";
+    var nt=predict.items.filter(function(x){return x.state==="today";}).length;
+    prog.textContent=(nt||nn)?("今日 "+nt+" 只 · 次日 "+nn+" 只"):"";
     return;
   }
   if(pool.mode==="watch"){

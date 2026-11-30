@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-30T17:06:51.258Z",
+  "exportedAt": "2026-11-30T17:07:17.011Z",
   "groups": [
     {
       "id": "g1",
@@ -109,13 +109,13 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "603030",
-      "name": "全筑股份",
+      "code": "603324",
+      "name": "盛剑科技",
       "group": "gmwtoyat7"
     },
     {
-      "code": "603324",
-      "name": "盛剑科技",
+      "code": "603030",
+      "name": "全筑股份",
       "group": "gmwtoyat7"
     },
     {
@@ -144,5 +144,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-30T17:06:51.258Z"
+  "updatedAt": "2026-11-30T17:07:17.011Z"
 }

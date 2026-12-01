@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-01T19:50:37.536Z",
+  "exportedAt": "2026-12-01T19:50:40.556Z",
   "groups": [
     {
       "id": "g1",
@@ -36,13 +36,8 @@
       "name": "冰雪经济"
     }
   ],
-  "activeGroup": "g1",
+  "activeGroup": "gmwtoyat7",
   "watchlist": [
-    {
-      "code": "002579",
-      "name": "中京电子",
-      "group": "g1"
-    },
     {
       "code": "002242",
       "name": "九阳股份",
@@ -119,6 +114,11 @@
       "group": "gmwtoyat7"
     },
     {
+      "code": "002579",
+      "name": "中京电子",
+      "group": "gmwtoyat7"
+    },
+    {
       "code": "301052",
       "name": "果麦文化",
       "group": "g3"
@@ -149,5 +149,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-01T19:50:37.536Z"
+  "updatedAt": "2026-12-01T19:50:40.556Z"
 }

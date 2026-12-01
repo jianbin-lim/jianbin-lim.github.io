@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-01T06:39:58.969Z",
+  "exportedAt": "2026-12-01T06:40:10.633Z",
   "groups": [
     {
       "id": "g1",
@@ -32,7 +32,7 @@
       "name": "农业+养殖+水产"
     }
   ],
-  "activeGroup": "gmwce8f0t",
+  "activeGroup": "gmwxudigf",
   "watchlist": [
     {
       "code": "600467",
@@ -145,5 +145,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-01T06:39:58.969Z"
+  "updatedAt": "2026-12-01T06:40:10.633Z"
 }

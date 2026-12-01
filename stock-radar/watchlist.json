@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-01T19:50:50.083Z",
+  "exportedAt": "2026-12-01T19:50:55.884Z",
   "groups": [
     {
       "id": "g1",
@@ -38,6 +38,11 @@
   ],
   "activeGroup": "gmwtoyat7",
   "watchlist": [
+    {
+      "code": "002579",
+      "name": "中京电子",
+      "group": "gmwtoyat7"
+    },
     {
       "code": "002197",
       "name": "证通电子",
@@ -119,11 +124,6 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "002579",
-      "name": "中京电子",
-      "group": "gmwtoyat7"
-    },
-    {
       "code": "301052",
       "name": "果麦文化",
       "group": "g3"
@@ -154,5 +154,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-01T19:50:50.083Z"
+  "updatedAt": "2026-12-01T19:50:55.884Z"
 }

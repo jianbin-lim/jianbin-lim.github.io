@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-01T19:50:34.676Z",
+  "exportedAt": "2026-12-01T19:50:37.536Z",
   "groups": [
     {
       "id": "g1",
@@ -38,11 +38,6 @@
   ],
   "activeGroup": "g1",
   "watchlist": [
-    {
-      "code": "002197",
-      "name": "证通电子",
-      "group": "g1"
-    },
     {
       "code": "002579",
       "name": "中京电子",
@@ -154,5 +149,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-01T19:50:34.676Z"
+  "updatedAt": "2026-12-01T19:50:37.536Z"
 }

@@ -1,15 +1,11 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-11-30T22:10:37.273Z",
+  "exportedAt": "2026-12-01T06:38:30.839Z",
   "groups": [
     {
       "id": "g1",
-      "name": "龙头"
-    },
-    {
-      "id": "gmwtoyat7",
-      "name": "科技-国产"
+      "name": "玄字辈"
     },
     {
       "id": "g2",
@@ -20,8 +16,12 @@
       "name": "传媒短剧"
     },
     {
-      "id": "gmwxudigf",
-      "name": "农业+养殖+水产"
+      "id": "gmwtoyat7",
+      "name": "科技-国产"
+    },
+    {
+      "id": "gmwce6vdn",
+      "name": "冰雪经济"
     },
     {
       "id": "gmwce7ekq",
@@ -32,11 +32,11 @@
       "name": "独立趋势"
     },
     {
-      "id": "gmwce6vdn",
-      "name": "冰雪经济"
+      "id": "gmwxudigf",
+      "name": "农业+养殖+水产"
     }
   ],
-  "activeGroup": "g2",
+  "activeGroup": "gmwtoyat7",
   "watchlist": [
     {
       "code": "600467",
@@ -149,5 +149,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-11-30T22:10:37.273Z"
+  "updatedAt": "2026-12-01T06:38:30.839Z"
 }

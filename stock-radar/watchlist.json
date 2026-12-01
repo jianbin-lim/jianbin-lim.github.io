@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-01T19:47:47.318Z",
+  "exportedAt": "2026-12-01T19:47:58.968Z",
   "groups": [
     {
       "id": "g1",
@@ -39,6 +39,21 @@
   "activeGroup": "g1",
   "watchlist": [
     {
+      "code": "002242",
+      "name": "九阳股份",
+      "group": "g1"
+    },
+    {
+      "code": "000530",
+      "name": "冰山冷热",
+      "group": "g1"
+    },
+    {
+      "code": "002579",
+      "name": "中京电子",
+      "group": "g1"
+    },
+    {
       "code": "600467",
       "name": "好当家",
       "group": "gmwxudigf"
@@ -62,16 +77,6 @@
       "code": "603960",
       "name": "克来机电",
       "group": "g2"
-    },
-    {
-      "code": "002242",
-      "name": "九阳股份",
-      "group": "g1"
-    },
-    {
-      "code": "000530",
-      "name": "冰山冷热",
-      "group": "g1"
     },
     {
       "code": "002548",
@@ -144,5 +149,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-01T19:47:47.318Z"
+  "updatedAt": "2026-12-01T19:47:58.968Z"
 }

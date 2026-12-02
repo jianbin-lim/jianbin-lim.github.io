@@ -1,11 +1,15 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-02T06:22:35.310Z",
+  "exportedAt": "2026-12-02T21:21:07.119Z",
   "groups": [
     {
       "id": "g1",
-      "name": "玄字辈"
+      "name": "龙头"
+    },
+    {
+      "id": "gmwtoyat7",
+      "name": "科技-国产"
     },
     {
       "id": "g2",
@@ -16,8 +20,8 @@
       "name": "传媒短剧"
     },
     {
-      "id": "gmwtoyat7",
-      "name": "科技-国产"
+      "id": "gmwxudigf",
+      "name": "农业+养殖+水产"
     },
     {
       "id": "gmwce7ekq",
@@ -26,10 +30,6 @@
     {
       "id": "gmwce8f0t",
       "name": "独立趋势"
-    },
-    {
-      "id": "gmwxudigf",
-      "name": "农业+养殖+水产"
     },
     {
       "id": "gmwce6vdn",
@@ -54,6 +54,11 @@
       "group": "gmwtoyat7"
     },
     {
+      "code": "002197",
+      "name": "证通电子",
+      "group": "gmwtoyat7"
+    },
+    {
       "code": "600839",
       "name": "四川长虹",
       "group": "gmwtoyat7"
@@ -61,11 +66,6 @@
     {
       "code": "002579",
       "name": "中京电子",
-      "group": "gmwtoyat7"
-    },
-    {
-      "code": "002197",
-      "name": "证通电子",
       "group": "gmwtoyat7"
     },
     {
@@ -149,5 +149,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-02T06:22:35.310Z"
+  "updatedAt": "2026-12-02T21:21:07.120Z"
 }

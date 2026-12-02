@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-02T02:21:52.814Z",
+  "exportedAt": "2026-12-02T02:22:04.440Z",
   "groups": [
     {
       "id": "g1",
@@ -79,11 +79,6 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "603960",
-      "name": "克来机电",
-      "group": "g2"
-    },
-    {
       "code": "002548",
       "name": "金新农",
       "group": "gmwxudigf"
@@ -149,5 +144,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-02T02:21:52.814Z"
+  "updatedAt": "2026-12-02T02:22:04.440Z"
 }

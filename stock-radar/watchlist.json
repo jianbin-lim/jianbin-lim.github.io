@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-02T02:21:48.551Z",
+  "exportedAt": "2026-12-02T02:21:52.814Z",
   "groups": [
     {
       "id": "g1",
@@ -94,11 +94,6 @@
       "group": "gmwce7ekq"
     },
     {
-      "code": "002148",
-      "name": "北纬科技",
-      "group": "g2"
-    },
-    {
       "code": "301313",
       "name": "凡拓数创",
       "group": "g2"
@@ -154,5 +149,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-02T02:21:48.551Z"
+  "updatedAt": "2026-12-02T02:21:52.814Z"
 }

@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-02T05:51:23.649Z",
+  "exportedAt": "2026-12-02T05:51:31.771Z",
   "groups": [
     {
       "id": "g1",
@@ -44,13 +44,18 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "600839",
-      "name": "四川长虹",
+      "code": "000158",
+      "name": "常山北明",
       "group": "gmwtoyat7"
     },
     {
       "code": "002261",
       "name": "拓维信息",
+      "group": "gmwtoyat7"
+    },
+    {
+      "code": "600839",
+      "name": "四川长虹",
       "group": "gmwtoyat7"
     },
     {
@@ -77,11 +82,6 @@
       "code": "600467",
       "name": "好当家",
       "group": "gmwxudigf"
-    },
-    {
-      "code": "000158",
-      "name": "常山北明",
-      "group": "gmwtoyat7"
     },
     {
       "code": "300324",
@@ -154,5 +154,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-02T05:51:23.649Z"
+  "updatedAt": "2026-12-02T05:51:31.771Z"
 }

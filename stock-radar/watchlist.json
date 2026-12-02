@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-02T05:51:18.524Z",
+  "exportedAt": "2026-12-02T05:51:23.649Z",
   "groups": [
     {
       "id": "g1",
@@ -39,6 +39,11 @@
   "activeGroup": "gmwtoyat7",
   "watchlist": [
     {
+      "code": "600410",
+      "name": "华胜天成",
+      "group": "gmwtoyat7"
+    },
+    {
       "code": "600839",
       "name": "四川长虹",
       "group": "gmwtoyat7"
@@ -72,11 +77,6 @@
       "code": "600467",
       "name": "好当家",
       "group": "gmwxudigf"
-    },
-    {
-      "code": "600410",
-      "name": "华胜天成",
-      "group": "gmwtoyat7"
     },
     {
       "code": "000158",
@@ -154,5 +154,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-02T05:51:18.524Z"
+  "updatedAt": "2026-12-02T05:51:23.649Z"
 }

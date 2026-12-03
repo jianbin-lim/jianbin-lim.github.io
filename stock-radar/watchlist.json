@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-03T16:29:05.778Z",
+  "exportedAt": "2026-12-03T16:29:29.496Z",
   "groups": [
     {
       "id": "g1",
@@ -119,11 +119,6 @@
       "group": "g2"
     },
     {
-      "code": "603324",
-      "name": "盛剑科技",
-      "group": "gmwtoyat7"
-    },
-    {
       "code": "301052",
       "name": "果麦文化",
       "group": "g3"
@@ -149,5 +144,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-03T16:29:05.778Z"
+  "updatedAt": "2026-12-03T16:29:29.496Z"
 }

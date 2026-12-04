@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-04T19:39:23.881Z",
+  "exportedAt": "2026-12-04T19:39:37.814Z",
   "groups": [
     {
       "id": "g1",
@@ -14,10 +14,6 @@
     {
       "id": "g2",
       "name": "机器人"
-    },
-    {
-      "id": "g3",
-      "name": "传媒短剧"
     },
     {
       "id": "gmwxudigf",
@@ -36,7 +32,7 @@
       "name": "冰雪经济"
     }
   ],
-  "activeGroup": "g3",
+  "activeGroup": "gmwxudigf",
   "watchlist": [
     {
       "code": "002086",
@@ -104,11 +100,6 @@
       "group": "g2"
     },
     {
-      "code": "301052",
-      "name": "果麦文化",
-      "group": "g3"
-    },
-    {
       "code": "300829",
       "name": "金丹科技",
       "group": "gmwce8f0t"
@@ -129,5 +120,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-04T19:39:23.881Z"
+  "updatedAt": "2026-12-04T19:39:37.814Z"
 }

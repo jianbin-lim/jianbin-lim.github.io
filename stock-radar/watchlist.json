@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-04T19:39:37.814Z",
+  "exportedAt": "2026-12-04T19:39:43.852Z",
   "groups": [
     {
       "id": "g1",
@@ -70,11 +70,6 @@
       "group": "g1"
     },
     {
-      "code": "600467",
-      "name": "好当家",
-      "group": "gmwxudigf"
-    },
-    {
       "code": "300324",
       "name": "旋极信息",
       "group": "gmwtoyat7"
@@ -120,5 +115,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-04T19:39:37.814Z"
+  "updatedAt": "2026-12-04T19:39:43.852Z"
 }

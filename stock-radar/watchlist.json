@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-04T19:39:43.852Z",
+  "exportedAt": "2026-12-04T19:39:51.554Z",
   "groups": [
     {
       "id": "g1",
@@ -16,10 +16,6 @@
       "name": "机器人"
     },
     {
-      "id": "gmwxudigf",
-      "name": "农业+养殖+水产"
-    },
-    {
       "id": "gmwce7ekq",
       "name": "消费"
     },
@@ -32,7 +28,7 @@
       "name": "冰雪经济"
     }
   ],
-  "activeGroup": "gmwxudigf",
+  "activeGroup": "gmwce7ekq",
   "watchlist": [
     {
       "code": "002086",
@@ -75,11 +71,6 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "002548",
-      "name": "金新农",
-      "group": "gmwxudigf"
-    },
-    {
       "code": "600814",
       "name": "杭州解百",
       "group": "gmwce7ekq"
@@ -115,5 +106,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-04T19:39:43.852Z"
+  "updatedAt": "2026-12-04T19:39:51.554Z"
 }

@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-04T19:37:55.332Z",
+  "exportedAt": "2026-12-04T19:38:01.467Z",
   "groups": [
     {
       "id": "g1",
@@ -36,7 +36,7 @@
       "name": "冰雪经济"
     }
   ],
-  "activeGroup": "g1",
+  "activeGroup": "gmwtoyat7",
   "watchlist": [
     {
       "code": "002086",
@@ -144,5 +144,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-04T19:37:55.332Z"
+  "updatedAt": "2026-12-04T19:38:01.467Z"
 }

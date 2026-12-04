@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-04T19:37:39.952Z",
+  "exportedAt": "2026-12-04T19:37:55.332Z",
   "groups": [
     {
       "id": "g1",
@@ -38,6 +38,11 @@
   ],
   "activeGroup": "g1",
   "watchlist": [
+    {
+      "code": "002086",
+      "name": "东方海洋",
+      "group": "g1"
+    },
     {
       "code": "603960",
       "name": "克来机电",
@@ -139,5 +144,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-04T19:37:39.952Z"
+  "updatedAt": "2026-12-04T19:37:55.332Z"
 }

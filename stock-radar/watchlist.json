@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:13:44.899Z",
+  "exportedAt": "2026-12-06T18:13:49.565Z",
   "groups": [
     {
       "id": "g1",
@@ -23,11 +23,6 @@
   "activeGroup": "gmwtoyat7",
   "watchlist": [
     {
-      "code": "300047",
-      "name": "天源迪科",
-      "group": "gmwtoyat7"
-    },
-    {
       "code": "300324",
       "name": "旋极信息",
       "group": "gmwtoyat7"
@@ -45,6 +40,11 @@
     {
       "code": "002642",
       "name": "荣联科技",
+      "group": "gmwtoyat7"
+    },
+    {
+      "code": "300047",
+      "name": "天源迪科",
       "group": "gmwtoyat7"
     },
     {
@@ -113,5 +113,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-06T18:13:44.899Z"
+  "updatedAt": "2026-12-06T18:13:49.565Z"
 }

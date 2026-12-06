@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:06:14.759Z",
+  "exportedAt": "2026-12-06T18:06:19.894Z",
   "groups": [
     {
       "id": "g1",
@@ -23,11 +23,6 @@
   "activeGroup": "gmwtoyat7",
   "watchlist": [
     {
-      "code": "301391",
-      "name": "卡莱特",
-      "group": "gmwtoyat7"
-    },
-    {
       "code": "600410",
       "name": "华胜天成",
       "group": "gmwtoyat7"
@@ -45,6 +40,11 @@
     {
       "code": "002261",
       "name": "拓维信息",
+      "group": "gmwtoyat7"
+    },
+    {
+      "code": "301391",
+      "name": "卡莱特",
       "group": "gmwtoyat7"
     },
     {
@@ -93,5 +93,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-06T18:06:14.759Z"
+  "updatedAt": "2026-12-06T18:06:19.894Z"
 }

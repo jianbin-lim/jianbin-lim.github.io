@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:05:31.228Z",
+  "exportedAt": "2026-12-06T18:05:44.241Z",
   "groups": [
     {
       "id": "g1",
@@ -33,6 +33,11 @@
       "group": "gmwtoyat7"
     },
     {
+      "code": "600839",
+      "name": "四川长虹",
+      "group": "gmwtoyat7"
+    },
+    {
       "code": "002261",
       "name": "拓维信息",
       "group": "gmwtoyat7"
@@ -45,11 +50,6 @@
     {
       "code": "002197",
       "name": "证通电子",
-      "group": "gmwtoyat7"
-    },
-    {
-      "code": "600839",
-      "name": "四川长虹",
       "group": "gmwtoyat7"
     },
     {
@@ -88,5 +88,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-06T18:05:31.228Z"
+  "updatedAt": "2026-12-06T18:05:44.241Z"
 }

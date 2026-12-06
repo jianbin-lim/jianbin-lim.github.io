@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:34:38.139Z",
+  "exportedAt": "2026-12-06T18:34:40.148Z",
   "groups": [
     {
       "id": "g1",
@@ -48,11 +48,6 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "300339",
-      "name": "润和软件",
-      "group": "gmwtoyat7"
-    },
-    {
       "code": "300047",
       "name": "天源迪科",
       "group": "gmwtoyat7"
@@ -65,6 +60,11 @@
     {
       "code": "300541",
       "name": "先进数通",
+      "group": "gmwtoyat7"
+    },
+    {
+      "code": "300339",
+      "name": "润和软件",
       "group": "gmwtoyat7"
     },
     {
@@ -118,5 +118,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-06T18:34:38.139Z"
+  "updatedAt": "2026-12-06T18:34:40.148Z"
 }

@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:08:07.136Z",
+  "exportedAt": "2026-12-06T18:10:35.354Z",
   "groups": [
     {
       "id": "g1",
@@ -22,6 +22,11 @@
   ],
   "activeGroup": "gmwtoyat7",
   "watchlist": [
+    {
+      "code": "300366",
+      "name": "创意信息",
+      "group": "gmwtoyat7"
+    },
     {
       "code": "002197",
       "name": "证通电子",
@@ -98,5 +103,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-06T18:08:07.136Z"
+  "updatedAt": "2026-12-06T18:10:35.354Z"
 }

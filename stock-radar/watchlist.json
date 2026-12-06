@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:03:47.647Z",
+  "exportedAt": "2026-12-06T18:04:01.088Z",
   "groups": [
     {
       "id": "g1",
@@ -22,11 +22,6 @@
   ],
   "activeGroup": "g1",
   "watchlist": [
-    {
-      "code": "002086",
-      "name": "东方海洋",
-      "group": "g1"
-    },
     {
       "code": "002197",
       "name": "证通电子",
@@ -93,5 +88,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-06T18:03:47.647Z"
+  "updatedAt": "2026-12-06T18:04:01.088Z"
 }

@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:07:34.531Z",
+  "exportedAt": "2026-12-06T18:07:39.491Z",
   "groups": [
     {
       "id": "g1",
@@ -20,16 +20,11 @@
       "name": "独立趋势"
     }
   ],
-  "activeGroup": "gmwtoyat7",
+  "activeGroup": "g1",
   "watchlist": [
     {
       "code": "002642",
       "name": "荣联科技",
-      "group": "gmwtoyat7"
-    },
-    {
-      "code": "002261",
-      "name": "拓维信息",
       "group": "gmwtoyat7"
     },
     {
@@ -96,7 +91,12 @@
       "code": "600839",
       "name": "四川长虹",
       "group": "g1"
+    },
+    {
+      "code": "002261",
+      "name": "拓维信息",
+      "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-06T18:07:34.531Z"
+  "updatedAt": "2026-12-06T18:07:39.491Z"
 }

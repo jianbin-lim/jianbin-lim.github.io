@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:04:01.088Z",
+  "exportedAt": "2026-12-06T18:04:05.573Z",
   "groups": [
     {
       "id": "g1",
@@ -53,11 +53,6 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "600814",
-      "name": "杭州解百",
-      "group": "g1"
-    },
-    {
       "code": "301313",
       "name": "凡拓数创",
       "group": "g2"
@@ -88,5 +83,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-06T18:04:01.088Z"
+  "updatedAt": "2026-12-06T18:04:05.573Z"
 }

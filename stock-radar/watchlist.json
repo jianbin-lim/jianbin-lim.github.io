@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:06:31.410Z",
+  "exportedAt": "2026-12-06T18:07:09.502Z",
   "groups": [
     {
       "id": "g1",
@@ -22,6 +22,11 @@
   ],
   "activeGroup": "gmwtoyat7",
   "watchlist": [
+    {
+      "code": "002642",
+      "name": "荣联科技",
+      "group": "gmwtoyat7"
+    },
     {
       "code": "600410",
       "name": "华胜天成",
@@ -93,5 +98,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-06T18:06:31.410Z"
+  "updatedAt": "2026-12-06T18:07:09.502Z"
 }

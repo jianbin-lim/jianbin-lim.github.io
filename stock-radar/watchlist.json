@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:11:36.628Z",
+  "exportedAt": "2026-12-06T18:13:44.899Z",
   "groups": [
     {
       "id": "g1",
@@ -22,6 +22,11 @@
   ],
   "activeGroup": "gmwtoyat7",
   "watchlist": [
+    {
+      "code": "300047",
+      "name": "天源迪科",
+      "group": "gmwtoyat7"
+    },
     {
       "code": "300324",
       "name": "旋极信息",
@@ -108,5 +113,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-06T18:11:36.628Z"
+  "updatedAt": "2026-12-06T18:13:44.899Z"
 }

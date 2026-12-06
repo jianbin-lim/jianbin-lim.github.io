@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:07:09.502Z",
+  "exportedAt": "2026-12-06T18:07:18.796Z",
   "groups": [
     {
       "id": "g1",
@@ -20,16 +20,11 @@
       "name": "独立趋势"
     }
   ],
-  "activeGroup": "gmwtoyat7",
+  "activeGroup": "g1",
   "watchlist": [
     {
       "code": "002642",
       "name": "荣联科技",
-      "group": "gmwtoyat7"
-    },
-    {
-      "code": "600410",
-      "name": "华胜天成",
       "group": "gmwtoyat7"
     },
     {
@@ -96,7 +91,12 @@
       "code": "300949",
       "name": "奥雅股份",
       "group": "gmwce8f0t"
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-06T18:07:09.502Z"
+  "updatedAt": "2026-12-06T18:07:18.796Z"
 }

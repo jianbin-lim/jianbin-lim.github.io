@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:03:43.456Z",
+  "exportedAt": "2026-12-06T18:03:47.647Z",
   "groups": [
     {
       "id": "g1",
@@ -53,11 +53,6 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "000530",
-      "name": "冰山冷热",
-      "group": "g1"
-    },
-    {
       "code": "300324",
       "name": "旋极信息",
       "group": "gmwtoyat7"
@@ -98,5 +93,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-06T18:03:43.456Z"
+  "updatedAt": "2026-12-06T18:03:47.647Z"
 }

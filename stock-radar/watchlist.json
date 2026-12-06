@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:07:28.033Z",
+  "exportedAt": "2026-12-06T18:07:30.064Z",
   "groups": [
     {
       "id": "g1",
@@ -20,7 +20,7 @@
       "name": "独立趋势"
     }
   ],
-  "activeGroup": "g1",
+  "activeGroup": "gmwtoyat7",
   "watchlist": [
     {
       "code": "002642",
@@ -98,5 +98,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-06T18:07:28.033Z"
+  "updatedAt": "2026-12-06T18:07:30.064Z"
 }

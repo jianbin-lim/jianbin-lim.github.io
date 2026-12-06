@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-06T18:06:19.894Z",
+  "exportedAt": "2026-12-06T18:06:27.268Z",
   "groups": [
     {
       "id": "g1",
@@ -48,13 +48,13 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "301316",
-      "name": "慧博云通",
+      "code": "002197",
+      "name": "证通电子",
       "group": "gmwtoyat7"
     },
     {
-      "code": "002197",
-      "name": "证通电子",
+      "code": "301316",
+      "name": "慧博云通",
       "group": "gmwtoyat7"
     },
     {
@@ -93,5 +93,5 @@
       "group": "gmwce8f0t"
     }
   ],
-  "updatedAt": "2026-12-06T18:06:19.894Z"
+  "updatedAt": "2026-12-06T18:06:27.268Z"
 }

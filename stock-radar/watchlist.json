@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-07T17:17:42.598Z",
+  "exportedAt": "2026-12-07T17:17:49.074Z",
   "groups": [
     {
       "id": "g1",
@@ -94,11 +94,6 @@
       "group": "gmwce8f0t"
     },
     {
-      "code": "300115",
-      "name": "长盈精密",
-      "group": "g2"
-    },
-    {
       "code": "300006",
       "name": "莱美药业",
       "group": "gmwce8f0t"
@@ -134,5 +129,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-07T17:17:42.598Z"
+  "updatedAt": "2026-12-07T17:17:49.074Z"
 }

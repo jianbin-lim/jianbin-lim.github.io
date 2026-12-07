@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-07T17:05:03.324Z",
+  "exportedAt": "2026-12-07T17:05:06.013Z",
   "groups": [
     {
       "id": "g1",
@@ -36,16 +36,11 @@
       "name": "冰雪经济"
     }
   ],
-  "activeGroup": "gmwtoyat7",
+  "activeGroup": "g1",
   "watchlist": [
     {
       "code": "300324",
       "name": "旋极信息",
-      "group": "gmwtoyat7"
-    },
-    {
-      "code": "002197",
-      "name": "证通电子",
       "group": "gmwtoyat7"
     },
     {
@@ -137,7 +132,12 @@
       "code": "002261",
       "name": "拓维信息",
       "group": "g1"
+    },
+    {
+      "code": "002197",
+      "name": "证通电子",
+      "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-07T17:05:03.324Z"
+  "updatedAt": "2026-12-07T17:05:06.013Z"
 }

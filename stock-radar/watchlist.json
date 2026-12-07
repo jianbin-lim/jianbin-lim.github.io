@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-07T17:43:39.444Z",
+  "exportedAt": "2026-12-07T17:44:00.228Z",
   "groups": [
     {
       "id": "g1",
@@ -16,8 +16,13 @@
       "name": "机器人"
     }
   ],
-  "activeGroup": "g2",
+  "activeGroup": "gmwtoyat7",
   "watchlist": [
+    {
+      "code": "002065",
+      "name": "东华软件",
+      "group": "gmwtoyat7"
+    },
     {
       "code": "300324",
       "name": "旋极信息",
@@ -104,5 +109,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-07T17:43:39.444Z"
+  "updatedAt": "2026-12-07T17:44:00.228Z"
 }

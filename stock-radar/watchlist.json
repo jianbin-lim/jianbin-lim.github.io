@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-07T17:44:08.761Z",
+  "exportedAt": "2026-12-07T17:44:22.040Z",
   "groups": [
     {
       "id": "g1",
@@ -49,13 +49,13 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "002065",
-      "name": "东华软件",
+      "code": "300541",
+      "name": "先进数通",
       "group": "gmwtoyat7"
     },
     {
-      "code": "300541",
-      "name": "先进数通",
+      "code": "002065",
+      "name": "东华软件",
       "group": "gmwtoyat7"
     },
     {
@@ -109,5 +109,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-07T17:44:08.761Z"
+  "updatedAt": "2026-12-07T17:44:22.040Z"
 }

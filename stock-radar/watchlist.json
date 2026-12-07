@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-07T17:19:03.742Z",
+  "exportedAt": "2026-12-07T17:27:09.494Z",
   "groups": [
     {
       "id": "g1",
@@ -14,14 +14,6 @@
     {
       "id": "g2",
       "name": "机器人"
-    },
-    {
-      "id": "gmwxudigf",
-      "name": "农业+养殖+水产"
-    },
-    {
-      "id": "gmwce6vdn",
-      "name": "冰雪经济"
     }
   ],
   "activeGroup": "g1",
@@ -102,5 +94,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-07T17:19:03.742Z"
+  "updatedAt": "2026-12-07T17:27:09.494Z"
 }

@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-08T16:31:13.698Z",
+  "exportedAt": "2026-12-08T16:31:30.816Z",
   "groups": [
     {
       "id": "g1",
@@ -29,8 +29,8 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "300925",
-      "name": "法本信息",
+      "code": "301316",
+      "name": "慧博云通",
       "group": "gmwtoyat7"
     },
     {
@@ -39,8 +39,8 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "301316",
-      "name": "慧博云通",
+      "code": "300925",
+      "name": "法本信息",
       "group": "gmwtoyat7"
     },
     {
@@ -99,5 +99,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-08T16:31:13.698Z"
+  "updatedAt": "2026-12-08T16:31:30.816Z"
 }

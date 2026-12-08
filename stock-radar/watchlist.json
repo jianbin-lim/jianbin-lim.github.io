@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-08T06:58:16.505Z",
+  "exportedAt": "2026-12-08T06:58:28.571Z",
   "groups": [
     {
       "id": "g1",
@@ -12,31 +12,11 @@
       "name": "机器人"
     },
     {
-      "id": "g3",
-      "name": "传媒短剧"
-    },
-    {
       "id": "gmwtoyat7",
       "name": "科技-国产"
-    },
-    {
-      "id": "gmwce7ekq",
-      "name": "消费"
-    },
-    {
-      "id": "gmwce8f0t",
-      "name": "独立趋势"
-    },
-    {
-      "id": "gmwxudigf",
-      "name": "农业+养殖+水产"
-    },
-    {
-      "id": "gmwce6vdn",
-      "name": "冰雪经济"
     }
   ],
-  "activeGroup": "g2",
+  "activeGroup": "gmwtoyat7",
   "watchlist": [
     {
       "code": "300324",
@@ -129,5 +109,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-08T06:58:16.506Z"
+  "updatedAt": "2026-12-08T06:58:28.571Z"
 }

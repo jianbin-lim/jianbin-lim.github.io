@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-08T16:25:39.781Z",
+  "exportedAt": "2026-12-08T16:28:39.590Z",
   "groups": [
     {
       "id": "g1",
@@ -26,11 +26,6 @@
     {
       "code": "301391",
       "name": "卡莱特",
-      "group": "gmwtoyat7"
-    },
-    {
-      "code": "002642",
-      "name": "荣联科技",
       "group": "gmwtoyat7"
     },
     {
@@ -99,5 +94,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-08T16:25:39.781Z"
+  "updatedAt": "2026-12-08T16:28:39.590Z"
 }

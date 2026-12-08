@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-08T16:31:04.667Z",
+  "exportedAt": "2026-12-08T16:31:13.698Z",
   "groups": [
     {
       "id": "g1",
@@ -24,13 +24,13 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "300925",
-      "name": "法本信息",
+      "code": "301391",
+      "name": "卡莱特",
       "group": "gmwtoyat7"
     },
     {
-      "code": "301391",
-      "name": "卡莱特",
+      "code": "300925",
+      "name": "法本信息",
       "group": "gmwtoyat7"
     },
     {
@@ -99,5 +99,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-08T16:31:04.667Z"
+  "updatedAt": "2026-12-08T16:31:13.698Z"
 }

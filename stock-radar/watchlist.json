@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-09T07:07:10.534Z",
+  "exportedAt": "2026-12-09T07:08:03.029Z",
   "groups": [
     {
       "id": "g1",
@@ -16,7 +16,7 @@
       "name": "科技-国产"
     }
   ],
-  "activeGroup": "g1",
+  "activeGroup": "g2",
   "watchlist": [
     {
       "code": "002197",
@@ -99,5 +99,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-09T07:07:10.535Z"
+  "updatedAt": "2026-12-09T07:08:03.029Z"
 }

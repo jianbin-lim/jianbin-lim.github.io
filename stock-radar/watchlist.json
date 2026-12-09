@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-09T18:20:38.469Z",
+  "exportedAt": "2026-12-09T18:20:43.262Z",
   "groups": [
     {
       "id": "g1",
@@ -28,11 +28,6 @@
       "group": "gmxggcoot"
     },
     {
-      "code": "003029",
-      "name": "吉大正元",
-      "group": "gmxggcoot"
-    },
-    {
       "code": "000555",
       "name": "神州信息",
       "group": "gmxggcoot"
@@ -40,6 +35,11 @@
     {
       "code": "603232",
       "name": "格尔软件",
+      "group": "gmxggcoot"
+    },
+    {
+      "code": "003029",
+      "name": "吉大正元",
       "group": "gmxggcoot"
     },
     {
@@ -123,5 +123,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-09T18:20:38.469Z"
+  "updatedAt": "2026-12-09T18:20:43.262Z"
 }

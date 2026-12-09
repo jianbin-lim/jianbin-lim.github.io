@@ -1,22 +1,26 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-09T07:08:10.271Z",
+  "exportedAt": "2026-12-09T18:19:16.591Z",
   "groups": [
     {
       "id": "g1",
-      "name": "龙头"
+      "name": "华为核心"
     },
     {
       "id": "gmwtoyat7",
       "name": "科技-国产"
     },
     {
+      "id": "gmxggcoot",
+      "name": "量子科技"
+    },
+    {
       "id": "g2",
       "name": "机器人"
     }
   ],
-  "activeGroup": "gmwtoyat7",
+  "activeGroup": "gmxggcoot",
   "watchlist": [
     {
       "code": "002197",
@@ -99,5 +103,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-09T07:08:10.271Z"
+  "updatedAt": "2026-12-09T18:19:16.591Z"
 }

@@ -1,22 +1,22 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-09T07:08:03.029Z",
+  "exportedAt": "2026-12-09T07:08:10.271Z",
   "groups": [
     {
       "id": "g1",
       "name": "龙头"
     },
     {
-      "id": "g2",
-      "name": "机器人"
-    },
-    {
       "id": "gmwtoyat7",
       "name": "科技-国产"
+    },
+    {
+      "id": "g2",
+      "name": "机器人"
     }
   ],
-  "activeGroup": "g2",
+  "activeGroup": "gmwtoyat7",
   "watchlist": [
     {
       "code": "002197",
@@ -99,5 +99,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-09T07:08:03.029Z"
+  "updatedAt": "2026-12-09T07:08:10.271Z"
 }

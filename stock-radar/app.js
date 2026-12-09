@@ -304,7 +304,7 @@ function addWatch(code,name,group){
   if(!code||isWatched(code)) return false;
   if(watchList.length>=80){ toast("关注清单最多 80 只，请先移除一些。"); return false; }
   var gid=groupById(group)?group:activeGroupId();
-  watchList.unshift({code:code,name:name||"",group:gid});
+  watchList.push({code:code,name:name||"",group:gid});
   activeWatchGroup=gid;
   saveWatch();
   toast("已关注 "+(name||code)+" → "+groupName(gid)+"。");
@@ -1820,7 +1820,7 @@ function maxIntervalRange(daily,w){
   }
   return best;
 }
-// 未来 10 个交易日：指数不动、逐日取“不触发价格异动”的最大单日涨幅
+// 未来 20 个交易日：指数不动、逐日取“不触发价格异动”的最大单日涨幅
 function futurePlan(daily,opt){
   var last=daily.length-1;
   if(last<10||daily[last].idxClose==null) return [];
@@ -1830,7 +1830,7 @@ function futurePlan(daily,opt){
   var limit=opt.limit||10;
   var out=[];
   var futureDate=nextTradeDate(daily[last].date);
-  for(var k=1;k<=11;k++){
+  for(var k=1;k<=21;k++){
     var i=last+k;
     var prev=closes[i-1];
     if(prev==null) break;
@@ -2392,7 +2392,7 @@ function renderFuture(a){
   }
   // 15:00 收盘后 T+0 已经切到下一交易日；盘中 T+0 才是今天。
   var isClosed=!!a.closed;
-  var rows=(a.future||[]).slice(0,isClosed?11:10);
+  var rows=(a.future||[]).slice(0,isClosed?21:20);
   body.innerHTML=(isClosed?"":todayRowHtml(a))+rows.map(function(f){
     var label=isClosed?f.day-1:f.day;
     var gainCls=f.gain>0?"r":"dm";

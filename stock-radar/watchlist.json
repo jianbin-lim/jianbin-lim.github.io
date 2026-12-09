@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-09T02:55:06.552Z",
+  "exportedAt": "2026-12-09T02:55:10.321Z",
   "groups": [
     {
       "id": "g1",
@@ -16,7 +16,7 @@
       "name": "机器人"
     }
   ],
-  "activeGroup": "gmwtoyat7",
+  "activeGroup": "g2",
   "watchlist": [
     {
       "code": "002197",
@@ -99,5 +99,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-09T02:55:06.552Z"
+  "updatedAt": "2026-12-09T02:55:10.321Z"
 }

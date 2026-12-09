@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-09T18:19:16.591Z",
+  "exportedAt": "2026-12-09T18:20:02.800Z",
   "groups": [
     {
       "id": "g1",
@@ -22,6 +22,11 @@
   ],
   "activeGroup": "gmxggcoot",
   "watchlist": [
+    {
+      "code": "603232",
+      "name": "格尔软件",
+      "group": "gmxggcoot"
+    },
     {
       "code": "002197",
       "name": "证通电子",
@@ -103,5 +108,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-09T18:19:16.591Z"
+  "updatedAt": "2026-12-09T18:20:02.800Z"
 }

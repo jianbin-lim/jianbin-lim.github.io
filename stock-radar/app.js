@@ -1286,13 +1286,6 @@ async function evaluatePoolItem(item){
   var idxRows=idx.rows.filter(function(r){ return r.date<=maxDate; }).slice(-60);
   if(idxRows.length<8) throw new Error("指数数据不足");
   var minfo=monitorInfoFor(item.code);
-  var mstart=minfo.start&&minfo.start<=maxDate?minfo.start:"";
-  if(mstart){
-    var zr=rows.filter(function(r){ return r.date>=mstart; });
-    var zi=idxRows.filter(function(r){ return r.date>=mstart; });
-    if(zr.length>=8&&zi.length>=8){ rows=zr; idxRows=zi; }
-    else mstart="";
-  }
   var mexit=minfo.exited?minfo.end:"";
   // 盘口价已经属于今天：补一根当日K线，让预测按现价而不是昨收计算。
   // 指数当天涨跌在盘口接口里不可得，这里按 0 处理，只用于池内快速预测；
@@ -2198,7 +2191,7 @@ function render(data){
         '<button type="button" class="watch-inline'+(isWatched(q.code)?" on":"")+'" data-watch-code="'+esc(q.code)+'" data-watch-name="'+esc(name)+'">'+(isWatched(q.code)?"★ 已关注":"＋ 关注")+'</button>'+
       '</div>'+
       '<div class="stock-date">'+(rt?(closed?'收盘':'实时')+' <b style="color:var(--tx2)">'+esc(rt.date)+' '+esc(rt.time)+'</b>':'数据截至 <b style="color:var(--tx2)">'+esc(last.date)+'</b>')+' · '+esc(setSourceNote(s))+
-        (rt?(closed?' · 腾讯行情':' · 实时腾讯'):'')+(a.missingIndex&&!rt?' · 指数缺失 '+a.missingIndex+' 日':'')+(a.monitorReset?' · 监管重置 '+esc(a.monitorReset):'')+(a.monitorExit?' · 已出监管 '+esc(a.monitorExit):'')+
+        (rt?(closed?' · 腾讯行情':' · 实时腾讯'):'')+(a.missingIndex&&!rt?' · 指数缺失 '+a.missingIndex+' 日':'')+(a.monitorExit?' · 已出监管 '+esc(a.monitorExit):'')+
       '</div>'+
     '</div>'+
     '<div class="stock-quote">'+
@@ -2227,7 +2220,7 @@ function renderVerdict(a,last){
     ('数据截至 <b>'+esc(last.date)+'</b><br>最近异动 <b>'+(a.lastEvent?esc(a.lastEvent.triggerDate):"—")+'</b>');
   var desc=a.desc;
   if(rt) desc="今日开盘至今 "+fmtPct(rt.openPct)+"（今开 "+fmtPrice(rt.open)+" → "+(closed?"收盘 ":"现价 ")+fmtPrice(rt.price)+"）。"+desc;
-  if(a.monitorReset) desc="已按监管起点 "+a.monitorReset+" 重新计算，之前涨幅不再计入。"+(a.monitorExit?"监管期已于 "+a.monitorExit+" 结束。":"")+desc;
+  if(a.monitorExit) desc="监管期已于 "+a.monitorExit+" 结束；历史涨幅按正常周期计算。"+desc;
   else if(a.monitorExit) desc="监管期已于 "+a.monitorExit+" 结束；按正常周期计算，历史涨幅不重置。"+desc;
   $("#verdict").innerHTML=
     '<div class="verdict '+a.level+'">'+
@@ -2981,20 +2974,13 @@ async function runAnalyze(code,opts){
     var idxRows=idx.rows.filter(function(r){ return r.date<=maxDate; });
     if(idxRows.length<8) throw new Error("对应指数在截止日前的数据不足。");
     var minfo=monitorInfoFor(info.code);
-    var mstart=minfo.start&&minfo.start<=maxDate&&(!asof||minfo.start<=asof)?minfo.start:"";
-    if(mstart){
-      var zr=rows.filter(function(r){ return r.date>=mstart; });
-      var zi=idxRows.filter(function(r){ return r.date>=mstart; });
-      if(zr.length>=8&&zi.length>=8){ rows=zr; idxRows=zi; }
-      else mstart="";
-    }
     var mexit=minfo.exited?minfo.end:"";
     var name=stock.name||info.code;
     var isST=/ST/i.test(name);
     var th=thresholds(info.board,isST);
     var opt={
       board:info.board,boardName:info.boardName,isST:isST,
-      abn:th.abn,repeat:th.repeat,limit:th.limit,monitorReset:mstart,monitorExit:mexit,
+      abn:th.abn,repeat:th.repeat,limit:th.limit,monitorExit:mexit,
       name:name,indexName:idx.name||info.index.name,indexCode:info.index.code
     };
     var priorRows=rows.slice(), priorIdx=idxRows.slice();

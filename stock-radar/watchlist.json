@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-10T18:23:46.063Z",
+  "exportedAt": "2026-12-10T18:23:53.113Z",
   "groups": [
     {
       "id": "g1",
@@ -20,7 +20,7 @@
       "name": "机器人"
     }
   ],
-  "activeGroup": "g2",
+  "activeGroup": "gmxggcoot",
   "watchlist": [
     {
       "code": "603232",
@@ -83,11 +83,6 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "301313",
-      "name": "凡拓数创",
-      "group": "g2"
-    },
-    {
       "code": "002685",
       "name": "华东重机",
       "group": "g1"
@@ -123,5 +118,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-10T18:23:46.063Z"
+  "updatedAt": "2026-12-10T18:23:53.113Z"
 }

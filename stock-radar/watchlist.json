@@ -1,11 +1,11 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-10T17:05:44.420Z",
+  "exportedAt": "2026-12-10T17:06:17.049Z",
   "groups": [
     {
       "id": "g1",
-      "name": "华为核心"
+      "name": "国产算力"
     },
     {
       "id": "gmwtoyat7",
@@ -20,7 +20,7 @@
       "name": "机器人"
     }
   ],
-  "activeGroup": "gmwtoyat7",
+  "activeGroup": "g1",
   "watchlist": [
     {
       "code": "603232",
@@ -131,7 +131,12 @@
       "code": "002456",
       "name": "欧菲光",
       "group": "g1"
+    },
+    {
+      "code": "002685",
+      "name": "华东重机",
+      "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-10T17:05:44.420Z"
+  "updatedAt": "2026-12-10T17:06:17.049Z"
 }

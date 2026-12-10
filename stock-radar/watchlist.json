@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-10T06:42:46.237Z",
+  "exportedAt": "2026-12-10T06:46:45.390Z",
   "groups": [
     {
       "id": "g1",
@@ -20,7 +20,7 @@
       "name": "量子科技"
     }
   ],
-  "activeGroup": "gmxggcoot",
+  "activeGroup": "g1",
   "watchlist": [
     {
       "code": "603232",
@@ -133,5 +133,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-10T06:42:46.237Z"
+  "updatedAt": "2026-12-10T06:46:45.390Z"
 }

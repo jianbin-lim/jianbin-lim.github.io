@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-11T20:51:29.387Z",
+  "exportedAt": "2026-12-11T20:51:38.852Z",
   "groups": [
     {
       "id": "g1",
@@ -108,15 +108,10 @@
       "group": "g1"
     },
     {
-      "code": "600839",
-      "name": "四川长虹",
-      "group": "g1"
-    },
-    {
       "code": "002017",
       "name": "东信和平",
       "group": "gmxggcoot"
     }
   ],
-  "updatedAt": "2026-12-11T20:51:29.387Z"
+  "updatedAt": "2026-12-11T20:51:38.852Z"
 }

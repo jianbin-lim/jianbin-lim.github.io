@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-11T20:52:05.119Z",
+  "exportedAt": "2026-12-11T20:52:17.305Z",
   "groups": [
     {
       "id": "g1",
@@ -23,13 +23,13 @@
   "activeGroup": "gmxggcoot",
   "watchlist": [
     {
-      "code": "603232",
-      "name": "格尔软件",
+      "code": "002268",
+      "name": "电科网安",
       "group": "gmxggcoot"
     },
     {
-      "code": "002268",
-      "name": "电科网安",
+      "code": "603232",
+      "name": "格尔软件",
       "group": "gmxggcoot"
     },
     {
@@ -113,5 +113,5 @@
       "group": "gmxggcoot"
     }
   ],
-  "updatedAt": "2026-12-11T20:52:05.119Z"
+  "updatedAt": "2026-12-11T20:52:17.305Z"
 }

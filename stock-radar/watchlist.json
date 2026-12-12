@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-12T18:54:06.453Z",
+  "exportedAt": "2026-12-12T18:54:12.861Z",
   "groups": [
     {
       "id": "g1",
@@ -46,11 +46,6 @@
       "code": "003029",
       "name": "吉大正元",
       "group": "gmxggcoot"
-    },
-    {
-      "code": "300324",
-      "name": "旋极信息",
-      "group": "gmwtoyat7"
     },
     {
       "code": "301316",
@@ -113,5 +108,5 @@
       "group": "gmxggcoot"
     }
   ],
-  "updatedAt": "2026-12-12T18:54:06.453Z"
+  "updatedAt": "2026-12-12T18:54:12.861Z"
 }

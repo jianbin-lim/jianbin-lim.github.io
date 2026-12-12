@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-12T18:50:36.213Z",
+  "exportedAt": "2026-12-12T18:50:48.796Z",
   "groups": [
     {
       "id": "g1",
@@ -20,7 +20,7 @@
       "name": "机器人"
     }
   ],
-  "activeGroup": "gmwtoyat7",
+  "activeGroup": "g1",
   "watchlist": [
     {
       "code": "002268",
@@ -50,11 +50,6 @@
     {
       "code": "300324",
       "name": "旋极信息",
-      "group": "gmwtoyat7"
-    },
-    {
-      "code": "301391",
-      "name": "卡莱特",
       "group": "gmwtoyat7"
     },
     {
@@ -108,10 +103,15 @@
       "group": "g1"
     },
     {
+      "code": "301391",
+      "name": "卡莱特",
+      "group": "g1"
+    },
+    {
       "code": "002017",
       "name": "东信和平",
       "group": "gmxggcoot"
     }
   ],
-  "updatedAt": "2026-12-12T18:50:36.213Z"
+  "updatedAt": "2026-12-12T18:50:48.796Z"
 }

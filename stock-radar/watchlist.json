@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-12T19:01:06.838Z",
+  "exportedAt": "2026-12-12T19:05:29.926Z",
   "groups": [
     {
       "id": "g1",
@@ -35,6 +35,11 @@
     {
       "code": "000555",
       "name": "神州信息",
+      "group": "gmxggcoot"
+    },
+    {
+      "code": "002017",
+      "name": "东信和平",
       "group": "gmxggcoot"
     },
     {
@@ -101,12 +106,7 @@
       "code": "000158",
       "name": "常山北明",
       "group": "g1"
-    },
-    {
-      "code": "002017",
-      "name": "东信和平",
-      "group": "gmxggcoot"
     }
   ],
-  "updatedAt": "2026-12-12T19:01:06.838Z"
+  "updatedAt": "2026-12-12T19:05:29.926Z"
 }

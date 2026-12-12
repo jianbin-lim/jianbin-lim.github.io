@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-12T19:05:29.926Z",
+  "exportedAt": "2026-12-12T19:05:37.629Z",
   "groups": [
     {
       "id": "g1",
@@ -43,13 +43,13 @@
       "group": "gmxggcoot"
     },
     {
-      "code": "600198",
-      "name": "大唐电信",
+      "code": "003029",
+      "name": "吉大正元",
       "group": "gmxggcoot"
     },
     {
-      "code": "003029",
-      "name": "吉大正元",
+      "code": "600198",
+      "name": "大唐电信",
       "group": "gmxggcoot"
     },
     {
@@ -108,5 +108,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-12T19:05:29.926Z"
+  "updatedAt": "2026-12-12T19:05:37.629Z"
 }

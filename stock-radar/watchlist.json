@@ -1,15 +1,11 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-14T19:16:28.931Z",
+  "exportedAt": "2026-12-14T19:16:36.604Z",
   "groups": [
     {
       "id": "g1",
       "name": "国产算力"
-    },
-    {
-      "id": "gmwtoyat7",
-      "name": "科技-国产"
     },
     {
       "id": "gmxggcoot",
@@ -20,7 +16,7 @@
       "name": "机器人"
     }
   ],
-  "activeGroup": "gmwtoyat7",
+  "activeGroup": "g1",
   "watchlist": [
     {
       "code": "002268",
@@ -46,11 +42,6 @@
       "code": "600198",
       "name": "大唐电信",
       "group": "gmxggcoot"
-    },
-    {
-      "code": "300339",
-      "name": "润和软件",
-      "group": "gmwtoyat7"
     },
     {
       "code": "002685",
@@ -86,7 +77,12 @@
       "code": "301316",
       "name": "慧博云通",
       "group": "g1"
+    },
+    {
+      "code": "300339",
+      "name": "润和软件",
+      "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-14T19:16:28.931Z"
+  "updatedAt": "2026-12-14T19:16:36.604Z"
 }

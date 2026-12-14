@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-14T19:15:59.658Z",
+  "exportedAt": "2026-12-14T19:16:11.557Z",
   "groups": [
     {
       "id": "g1",
@@ -53,11 +53,6 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "300925",
-      "name": "法本信息",
-      "group": "gmwtoyat7"
-    },
-    {
       "code": "300339",
       "name": "润和软件",
       "group": "gmwtoyat7"
@@ -98,5 +93,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-14T19:15:59.658Z"
+  "updatedAt": "2026-12-14T19:16:11.557Z"
 }

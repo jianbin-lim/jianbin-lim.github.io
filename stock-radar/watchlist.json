@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-14T19:15:48.485Z",
+  "exportedAt": "2026-12-14T19:15:59.658Z",
   "groups": [
     {
       "id": "g1",
@@ -53,11 +53,6 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "300047",
-      "name": "天源迪科",
-      "group": "gmwtoyat7"
-    },
-    {
       "code": "300925",
       "name": "法本信息",
       "group": "gmwtoyat7"
@@ -103,5 +98,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-14T19:15:48.485Z"
+  "updatedAt": "2026-12-14T19:15:59.658Z"
 }

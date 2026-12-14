@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-14T19:16:11.557Z",
+  "exportedAt": "2026-12-14T19:16:22.152Z",
   "groups": [
     {
       "id": "g1",
@@ -58,11 +58,6 @@
       "group": "gmwtoyat7"
     },
     {
-      "code": "301236",
-      "name": "软通动力",
-      "group": "gmwtoyat7"
-    },
-    {
       "code": "002685",
       "name": "华东重机",
       "group": "g1"
@@ -93,5 +88,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-14T19:16:11.557Z"
+  "updatedAt": "2026-12-14T19:16:22.152Z"
 }

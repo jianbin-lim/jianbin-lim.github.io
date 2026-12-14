@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-14T19:12:10.326Z",
+  "exportedAt": "2026-12-14T19:13:43.018Z",
   "groups": [
     {
       "id": "g1",
@@ -40,11 +40,6 @@
     {
       "code": "002017",
       "name": "东信和平",
-      "group": "gmxggcoot"
-    },
-    {
-      "code": "003029",
-      "name": "吉大正元",
       "group": "gmxggcoot"
     },
     {
@@ -108,5 +103,5 @@
       "group": "g1"
     }
   ],
-  "updatedAt": "2026-12-14T19:12:10.326Z"
+  "updatedAt": "2026-12-14T19:13:43.018Z"
 }

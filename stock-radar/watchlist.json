@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-20T18:02:17.176Z",
+  "exportedAt": "2026-12-20T18:02:37.045Z",
   "groups": [
     {
       "id": "g1",
@@ -121,7 +121,12 @@
       "code": "000888",
       "name": "峨眉山Ａ",
       "group": "gmxw5k2l0"
+    },
+    {
+      "code": "002467",
+      "name": "二六三",
+      "group": "gmxggcoot"
     }
   ],
-  "updatedAt": "2026-12-20T18:02:17.176Z"
+  "updatedAt": "2026-12-20T18:02:37.045Z"
 }

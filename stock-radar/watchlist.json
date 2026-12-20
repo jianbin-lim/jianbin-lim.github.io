@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-20T18:00:58.221Z",
+  "exportedAt": "2026-12-20T18:01:08.578Z",
   "groups": [
     {
       "id": "g1",
@@ -14,9 +14,13 @@
     {
       "id": "g2",
       "name": "机器人"
+    },
+    {
+      "id": "gmxw5jsuw",
+      "name": "周期核心"
     }
   ],
-  "activeGroup": "g1",
+  "activeGroup": "gmxw5jsuw",
   "watchlist": [
     {
       "code": "002268",
@@ -109,5 +113,5 @@
       "group": "g2"
     }
   ],
-  "updatedAt": "2026-12-20T18:00:58.221Z"
+  "updatedAt": "2026-12-20T18:01:08.578Z"
 }

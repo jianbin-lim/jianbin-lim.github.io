@@ -1,15 +1,11 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-20T18:01:10.530Z",
+  "exportedAt": "2026-12-20T18:01:21.180Z",
   "groups": [
     {
       "id": "g1",
       "name": "国产算力"
-    },
-    {
-      "id": "gmxw5jsuw",
-      "name": "周期核心"
     },
     {
       "id": "gmxggcoot",
@@ -18,9 +14,13 @@
     {
       "id": "g2",
       "name": "机器人"
+    },
+    {
+      "id": "gmxw5k2l0",
+      "name": "消费"
     }
   ],
-  "activeGroup": "gmxw5jsuw",
+  "activeGroup": "gmxw5k2l0",
   "watchlist": [
     {
       "code": "002268",
@@ -113,5 +113,5 @@
       "group": "g2"
     }
   ],
-  "updatedAt": "2026-12-20T18:01:10.530Z"
+  "updatedAt": "2026-12-20T18:01:21.180Z"
 }

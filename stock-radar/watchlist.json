@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-21T01:37:07.336Z",
+  "exportedAt": "2026-12-21T01:37:22.535Z",
   "groups": [
     {
       "id": "g1",
@@ -20,7 +20,7 @@
       "name": "消费"
     }
   ],
-  "activeGroup": "gmxggcoot",
+  "activeGroup": "g1",
   "watchlist": [
     {
       "code": "002268",
@@ -98,5 +98,5 @@
       "group": "gmxw5k2l0"
     }
   ],
-  "updatedAt": "2026-12-21T01:37:07.336Z"
+  "updatedAt": "2026-12-21T01:37:22.535Z"
 }

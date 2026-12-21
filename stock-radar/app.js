@@ -190,7 +190,7 @@ function saveWatchGroups(){
 }
 function groupById(id){ return watchGroups.filter(function(g){ return g.id===id; })[0]||null; }
 function groupName(id){ var g=groupById(id); return g?g.name:"未分组"; }
-function activeGroupId(){ return groupById(activeWatchGroup)?activeWatchGroup:DEFAULT_WATCH_GROUP_ID; }
+function activeGroupId(){ var g=defaultGroup(); return groupById(activeWatchGroup)?activeWatchGroup:(g?g.id:""); }
 function groupItems(){ var gid=activeGroupId(); return watchList.filter(function(x){ return x.group===gid; }); }
 function activeWatchIndex(code){ var list=groupItems(); for(var i=0;i<list.length;i++) if(list[i].code===code) return i; return -1; }
 function addWatchGroup(name){
@@ -201,7 +201,7 @@ function addWatchGroup(name){
   var g={id:"g"+Date.now().toString(36),name:name};
   watchGroups.push(g); saveWatchGroups(); renderWatchGroups(); return g;
 }
-function isDefaultGroup(id){ return id===DEFAULT_WATCH_GROUP_ID; }
+function isDefaultGroup(id){ var g=defaultGroup(); return !!g&&g.id===id; }
 function renameWatchGroup(id){
   var g=groupById(id); if(!g) return;
   var name=window.prompt("重命名分组",g.name);
@@ -466,19 +466,25 @@ function exportWatch(){
 function importWatchData(data,silent,force){
   var list=Array.isArray(data)?data:(data&&Array.isArray(data.watchlist)?data.watchlist:(data&&Array.isArray(data.watch)?data.watch:(data&&Array.isArray(data.items)?data.items:null)));
   if(!list){ toast("JSON 格式不对：需要数组，或包含 watchlist 数组的对象。"); return; }
+  if(!force && watchList.length && !window.confirm("导入会覆盖当前 "+watchList.length+" 只关注，继续？")) return;
   var old={};
   watchList.forEach(function(x){ old[x.code]=x.name||""; });
   var seen={}, out=[], skipped=0;
   try{
-    if(Array.isArray(data&&data.groups)){
+    if(Array.isArray(data&&data.groups)&&data.groups.length){
+      var seenId={}, seenName={}, incoming=[];
       data.groups.forEach(function(g){
         var id=String(g&&g.id||"").replace(/[^\w-]/g,"").slice(0,32);
         var nm=String(g&&g.name||"").trim().slice(0,20);
-        if(!id||!nm||groupById(id)||watchGroups.some(function(x){return x.name===nm;})) return;
-        if(watchGroups.length>=8) return;
-        watchGroups.push({id:id,name:nm});
+        if(!id||!nm||seenId[id]||seenName[nm]||incoming.length>=8) return;
+        seenId[id]=seenName[nm]=1;
+        incoming.push({id:id,name:nm});
       });
-      saveWatchGroups();
+      if(incoming.length){
+        watchGroups=incoming;
+        if(!groupById(activeWatchGroup)) activeWatchGroup=watchGroups[0].id;
+        saveWatchGroups();
+      }
     }
   }catch(e){}
   list.forEach(function(x){
@@ -493,10 +499,10 @@ function importWatchData(data,silent,force){
     out.push({code:raw,name:String((x&&x.name)||old[raw]||""),group:gid});
   });
   if(!out.length){ toast("没有可导入的有效 A 股代码。"); return; }
-  if(!force && watchList.length && !window.confirm("导入会覆盖当前 "+watchList.length+" 只关注，继续？")) return;
   watchList=out.slice(0,80);
   if(out.length>80) skipped+=out.length-80;
   if(data&&groupById(String(data.activeGroup||""))) activeWatchGroup=String(data.activeGroup);
+  saveWatchGroups();
   saveWatch();
   watchState.items=[];
   watchState.lastAt=0;
@@ -618,6 +624,13 @@ function cloudStamp(){
   var d=new Date();
   return String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");
 }
+function watchSignature(p){
+  return JSON.stringify({
+    groups:(p.groups||[]).map(function(g){ return [String(g.id||""),String(g.name||"")]; }),
+    active:String(p.activeGroup||""),
+    list:(p.watchlist||[]).map(function(x){ return [String(x.code||""),String(x.name||""),String(x.group||"")]; })
+  });
+}
 function cloudApply(data,sha){
   if(!data||!Array.isArray(data.watchlist)) throw new Error("云端文件格式不对");
   cloud.applying=true;
@@ -657,7 +670,9 @@ async function cloudPull(force){
     }
     var file=await r.json();
     var sha=file.sha||"";
-    if(!force && sha===cloud.cfg.sha){
+    var data=JSON.parse(cloudDecode(file.content));
+    if(!force && sha===cloud.cfg.sha && !cloud.dirty &&
+       watchSignature(data)===watchSignature(watchPayload())){
       setCloudStatus("已是最新 · "+cloudStamp(),"ok");
       return;
     }
@@ -665,7 +680,6 @@ async function cloudPull(force){
       setCloudStatus("云端有新版本，本机也有修改；请点“立即上传”或“保存并拉取”","warn");
       return;
     }
-    var data=JSON.parse(cloudDecode(file.content));
     cloudApply(data,sha);
   }catch(e){
     setCloudStatus("拉取失败："+(e.message||"网络错误"),"err");

@@ -1,7 +1,7 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-21T17:36:26.567Z",
+  "exportedAt": "2026-12-21T20:23:28.766Z",
   "groups": [
     {
       "id": "gmxggcoot",
@@ -24,7 +24,7 @@
       "name": "消费"
     }
   ],
-  "activeGroup": "g1",
+  "activeGroup": "g2",
   "watchlist": [
     {
       "code": "002268",
@@ -82,13 +82,13 @@
       "group": "g1"
     },
     {
-      "code": "603370",
-      "name": "华新精科",
+      "code": "600376",
+      "name": "首开股份",
       "group": "g2"
     },
     {
-      "code": "600376",
-      "name": "首开股份",
+      "code": "603370",
+      "name": "华新精科",
       "group": "g2"
     },
     {
@@ -117,5 +117,5 @@
       "group": "gmxwtq0rw"
     }
   ],
-  "updatedAt": "2026-12-21T17:36:26.567Z"
+  "updatedAt": "2026-12-21T20:23:28.766Z"
 }

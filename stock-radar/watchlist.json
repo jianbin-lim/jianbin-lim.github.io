@@ -1,15 +1,11 @@
 {
   "app": "异动雷达",
   "version": 2,
-  "exportedAt": "2026-12-21T17:29:56.234Z",
+  "exportedAt": "2026-12-21T17:29:59.719Z",
   "groups": [
     {
       "id": "gmxggcoot",
       "name": "量子安全"
-    },
-    {
-      "id": "gmxwtq0rw",
-      "name": "老周期"
     },
     {
       "id": "g1",
@@ -18,6 +14,10 @@
     {
       "id": "g2",
       "name": "机器人"
+    },
+    {
+      "id": "gmxwtq0rw",
+      "name": "老周期"
     },
     {
       "id": "gmxw5k2l0",
@@ -112,5 +112,5 @@
       "group": "gmxwtq0rw"
     }
   ],
-  "updatedAt": "2026-12-21T17:29:56.234Z"
+  "updatedAt": "2026-12-21T17:29:59.719Z"
 }
